@@ -11,6 +11,7 @@ https://pasus.tistory.com/229
   <br>
 [basic LMPC] terminated
 <br>
+<br>
 [incremental LMPC] simulation start...
   <br>
   1.190563 seconds (16.16 M allocations: 1.889 GiB, 15.38% gc time)
