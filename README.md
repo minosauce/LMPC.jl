@@ -1,7 +1,7 @@
 # LMPC.jl
 Linear Model Predictive Control for Wind Farm
 
-# Mathematical Reference
+## Mathematical Reference
 https://pasus.tistory.com/229
 
 ## Simulation Result:
