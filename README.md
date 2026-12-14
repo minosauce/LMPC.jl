@@ -1,10 +1,10 @@
 # LMPC.jl
 Linear Model Predictive Control for Wind Farm
 
-## Mathematical Formulation
+- Mathematical Formulation
 https://velog.io/@minosauce/LMPC
 
-## Mathematical Reference
+- Mathematical Reference
 https://pasus.tistory.com/229
 
 ## Simulation Result:
